@@ -8,7 +8,7 @@ If you bought an iPhone 15 Pro or any iPhone 16 in the U.S. between June 10, 202
 
 The official claim site is smartphoneaisettlement.com. Deadline to file is December 21, 2026. Filing is free. Valid claims are described as about $25 per eligible device, which can go up to $95 or down depending on how many people file.
 
-I put the official link, who qualifies, and the proof you need (serial number or Apple Account) on Settlement Watch: [LIVE_URL]/settlements/apple-siri-apple-intelligence
+I put the official link, who qualifies, and the proof you need (serial number or Apple Account) on Settlement Watch: https://settlement-watch-beta.vercel.app/settlements/apple-siri-apple-intelligence
 
 Not legal advice. Not affiliated with Apple or the administrator. Confirm everything on the official site.
 
@@ -26,7 +26,7 @@ Important: if you do nothing, the official FAQ says you will not get a payment b
 - Deadline: submit or postmark a claim by December 28, 2026
 - Official FAQ estimate: about $95–$280 per valid claim, which can be higher or lower depending on how many people file
 
-I also keep a free list of open settlements with official links only, plus a short quiz and optional deadline emails, here: [LIVE_URL]
+I also keep a free list of open settlements with official links only, plus a short quiz and optional deadline emails, here: https://settlement-watch-beta.vercel.app
 
 I am not a lawyer, not affiliated with Equifax or the administrator, and this is not legal advice. Always use the official site in your notice. Filing is free — don't pay a third party to file for you.
 
@@ -44,6 +44,6 @@ The official site says valid claims get $25 per eligible device, which may incre
 
 Deadline: online or postmarked by December 21, 2026.
 
-I summarized who qualifies, the payout, and the proof needed, with the official link, here: [LIVE_URL]/settlements/apple-siri-apple-intelligence
+I summarized who qualifies, the payout, and the proof needed, with the official link, here: https://settlement-watch-beta.vercel.app/settlements/apple-siri-apple-intelligence
 
 Not affiliated with Apple. Not legal advice. Confirm on the official site. Filing is free.
